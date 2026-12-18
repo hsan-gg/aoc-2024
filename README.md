@@ -10,9 +10,6 @@ cd day01
 cargo run --release
 ```
 
-## License
-[MIT](LICENSE)
-
 ## Performance
 ### Day 1
 
