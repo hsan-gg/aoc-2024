@@ -1,0 +1,9 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  rust:
+    uses: hsan-gg/.github/.github/workflows/rust.yml@main
+    with:
+      # Inputs are not committed: build against empty files, and skip the tests that read the real input.
+      placeholder-files: src/input.txt src/example.txt
+      test-args: --skip tests::test
