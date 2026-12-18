@@ -1,5 +1,18 @@
 # Advent of Code 2024
 
+My Rust solutions to [Advent of Code 2024](https://adventofcode.com/2024), days 1 to 20.
+Each day is its own Cargo crate in `dayNN/`.
+
+## Run
+Puzzle inputs are not committed ([Advent of Code asks not to share them](https://adventofcode.com/2024/about)). Save yours as `dayNN/src/input.txt`, then:
+```sh
+cd day01
+cargo run --release
+```
+
+## License
+[MIT](LICENSE)
+
 ## Performance
 ### Day 1
 
