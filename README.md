@@ -1,6 +1,6 @@
 # Advent of Code 2024
 
-My Rust solutions to [Advent of Code 2024](https://adventofcode.com/2024), days 1 to 20.
+My Rust solutions to [Advent of Code 2024](https://adventofcode.com/2024), days 1 to 25.
 Each day is its own Cargo crate in `dayNN/`.
 
 ## Run
