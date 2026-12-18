@@ -11,6 +11,7 @@ cargo run --release
 ```
 
 ## Performance
+Day 20 part 2 and days 21 to 25 are estimates: timed on generated inputs of the real size (141×141 track, 2,200 buyers, 520-computer network, 45-bit adder, 500 schematics), median of 7 runs.
 ### Day 1
 
 ````
@@ -155,5 +156,40 @@ part2 : 9.97ms
 ````
 ---------------
 part1 : 732.90µs
+part2 : 44.14ms (estimated)
+---------------
+````
+### Day 21 (estimated)
+````
+---------------
+part1 : 28.50µs
+part2 : 134.00µs
+---------------
+````
+### Day 22 (estimated)
+````
+---------------
+part1 : 8.46ms
+part2 : 26.74ms
+---------------
+````
+### Day 23 (estimated)
+````
+---------------
+part1 : 1.57ms
+part2 : 4.14ms
+---------------
+````
+### Day 24 (estimated)
+````
+---------------
+part1 : 104.70µs
+part2 : 86.60µs
+---------------
+````
+### Day 25 (estimated)
+````
+---------------
+part1 : 53.30µs
 ---------------
 ````
